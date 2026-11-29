@@ -1,139 +1,133 @@
 {
   "stats": {
     "commits": 0,
-    "pullRequests": 15,
-    "issues": 9,
-    "reviews": 16
+    "pullRequests": 8,
+    "issues": 4,
+    "reviews": 20
   },
   "contributions": [
     {
-      "title": "Pushed commits to TENET-DEV-AI/TENET-AI",
-      "description": "Code changes",
-      "date": "2026-11-27",
-      "url": "https://github.com/TENET-DEV-AI/TENET-AI",
-      "type": "commit"
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2026-11-28",
+      "type": "review"
     },
     {
-      "title": "unlabeled PR: undefined",
-      "description": "Pull request",
-      "date": "2026-11-27",
-      "type": "pull_request"
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2026-11-28",
+      "type": "review"
     },
     {
-      "title": "Pushed commits to TENET-DEV-AI/TENET-AI",
-      "description": "Code changes",
-      "date": "2026-11-27",
-      "url": "https://github.com/TENET-DEV-AI/TENET-AI",
-      "type": "commit"
+      "title": "closed issue: [BUG]:Navbar behavior disturbed on screen and display size 14-inch (35.6 cm) specially star and contribute button",
+      "description": "I have observe that on desktop display size 14-inch (35.6 cm) the navbar content is moving to right direction especially `star and contribute` which m",
+      "date": "2026-11-28",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2072",
+      "type": "issue"
     },
     {
-      "title": "Pushed commits to S3DFX-CYBER/Claude-Skills-Security",
-      "description": "Code changes",
-      "date": "2026-11-26",
-      "url": "https://github.com/S3DFX-CYBER/Claude-Skills-Security",
-      "type": "commit"
-    },
-    {
-      "title": "Pushed commits to S3DFX-CYBER/Claude-Skills-Security",
-      "description": "Code changes",
-      "date": "2026-11-26",
-      "url": "https://github.com/S3DFX-CYBER/Claude-Skills-Security",
-      "type": "commit"
-    },
-    {
-      "title": "Pushed commits to S3DFX-CYBER/Claude-Skills-Security",
-      "description": "Code changes",
-      "date": "2026-11-26",
-      "url": "https://github.com/S3DFX-CYBER/Claude-Skills-Security",
-      "type": "commit"
-    },
-    {
-      "title": "Pushed commits to TENET-DEV-AI/TENET-AI",
-      "description": "Code changes",
-      "date": "2026-11-26",
-      "url": "https://github.com/TENET-DEV-AI/TENET-AI",
-      "type": "commit"
-    },
-    {
-      "title": "Pushed commits to S3DFX-CYBER/Claude-Skills-Security",
-      "description": "Code changes",
-      "date": "2026-11-26",
-      "url": "https://github.com/S3DFX-CYBER/Claude-Skills-Security",
-      "type": "commit"
-    },
-    {
-      "title": "Pushed commits to S3DFX-CYBER/Claude-Skills-Security",
-      "description": "Code changes",
-      "date": "2026-11-26",
-      "url": "https://github.com/S3DFX-CYBER/Claude-Skills-Security",
-      "type": "commit"
-    },
-    {
-      "title": "opened PR: undefined",
-      "description": "Pull request",
-      "date": "2026-11-26",
-      "type": "pull_request"
+      "title": "closed issue: fix: the refresh jobs go green without publishing anything",
+      "description": "Two refresh workflows report success while publishing nothing.\n\n**Project data never published.** `refresh-project-data.yml` guards its commit with `g",
+      "date": "2026-11-28",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2116",
+      "type": "issue"
     },
     {
       "title": "merged PR: undefined",
       "description": "Pull request",
-      "date": "2026-11-26",
+      "date": "2026-11-28",
       "type": "pull_request"
     },
     {
       "title": "Reviewed PR: undefined",
       "description": "Pull request review",
-      "date": "2026-11-26",
+      "date": "2026-11-28",
       "type": "review"
     },
     {
       "title": "Reviewed PR: undefined",
       "description": "Pull request review",
-      "date": "2026-11-26",
+      "date": "2026-11-28",
       "type": "review"
     },
     {
       "title": "Reviewed PR: undefined",
       "description": "Pull request review",
-      "date": "2026-11-26",
+      "date": "2026-11-28",
       "type": "review"
     },
     {
       "title": "Reviewed PR: undefined",
       "description": "Pull request review",
-      "date": "2026-11-26",
+      "date": "2026-11-28",
       "type": "review"
     },
     {
       "title": "Reviewed PR: undefined",
       "description": "Pull request review",
-      "date": "2026-11-26",
+      "date": "2026-11-28",
       "type": "review"
     },
     {
       "title": "Reviewed PR: undefined",
       "description": "Pull request review",
-      "date": "2026-11-26",
+      "date": "2026-11-28",
       "type": "review"
     },
     {
       "title": "Reviewed PR: undefined",
       "description": "Pull request review",
-      "date": "2026-11-26",
+      "date": "2026-11-28",
       "type": "review"
     },
     {
       "title": "Reviewed PR: undefined",
       "description": "Pull request review",
-      "date": "2026-11-26",
+      "date": "2026-11-28",
       "type": "review"
     },
     {
       "title": "Reviewed PR: undefined",
       "description": "Pull request review",
-      "date": "2026-11-26",
+      "date": "2026-11-28",
+      "type": "review"
+    },
+    {
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2026-11-28",
+      "type": "review"
+    },
+    {
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2026-11-28",
+      "type": "review"
+    },
+    {
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2026-11-28",
+      "type": "review"
+    },
+    {
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2026-11-28",
+      "type": "review"
+    },
+    {
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2026-11-28",
+      "type": "review"
+    },
+    {
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2026-11-28",
       "type": "review"
     }
   ],
-  "lastUpdated": "2026-11-28T05:30:32.690Z"
+  "lastUpdated": "2026-11-29T04:37:22.346Z"
 }

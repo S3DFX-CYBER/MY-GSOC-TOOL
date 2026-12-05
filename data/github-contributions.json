@@ -2,131 +2,150 @@
   "stats": {
     "commits": 0,
     "pullRequests": 0,
-    "issues": 1,
-    "reviews": 53
+    "issues": 74,
+    "reviews": 0
   },
   "contributions": [
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-04",
-      "type": "review"
+      "title": "labeled issue: chore(ci): flag drift between the inline script in index.html and src/js/app.js",
+      "description": "`docs/TECHNICAL.md`, under \"The two copies of the app script\", describes the arrangement honestly: `index.html` carries a large inline `<script>` that",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2133",
+      "type": "issue"
     },
     {
-      "title": "Pushed commits to S3DFX-CYBER/FindMyGSoC",
-      "description": "Code changes",
-      "date": "2026-12-03",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC",
-      "type": "commit"
+      "title": "labeled issue: chore(ci): flag drift between the inline script in index.html and src/js/app.js",
+      "description": "`docs/TECHNICAL.md`, under \"The two copies of the app script\", describes the arrangement honestly: `index.html` carries a large inline `<script>` that",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2133",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "labeled issue: chore(ci): flag drift between the inline script in index.html and src/js/app.js",
+      "description": "`docs/TECHNICAL.md`, under \"The two copies of the app script\", describes the arrangement honestly: `index.html` carries a large inline `<script>` that",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2133",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "opened issue: chore(ci): flag drift between the inline script in index.html and src/js/app.js",
+      "description": "`docs/TECHNICAL.md`, under \"The two copies of the app script\", describes the arrangement honestly: `index.html` carries a large inline `<script>` that",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2133",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "labeled issue: docs: add Windows setup steps to CONTRIBUTING.md",
+      "description": "The local setup section of `CONTRIBUTING.md` (around line 42) gives one command, `npx serve . -l 3000`, and nothing else. On Windows that command fail",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2132",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "labeled issue: docs: add Windows setup steps to CONTRIBUTING.md",
+      "description": "The local setup section of `CONTRIBUTING.md` (around line 42) gives one command, `npx serve . -l 3000`, and nothing else. On Windows that command fail",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2132",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "labeled issue: docs: add Windows setup steps to CONTRIBUTING.md",
+      "description": "The local setup section of `CONTRIBUTING.md` (around line 42) gives one command, `npx serve . -l 3000`, and nothing else. On Windows that command fail",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2132",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "labeled issue: docs: add Windows setup steps to CONTRIBUTING.md",
+      "description": "The local setup section of `CONTRIBUTING.md` (around line 42) gives one command, `npx serve . -l 3000`, and nothing else. On Windows that command fail",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2132",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "opened issue: docs: add Windows setup steps to CONTRIBUTING.md",
+      "description": "The local setup section of `CONTRIBUTING.md` (around line 42) gives one command, `npx serve . -l 3000`, and nothing else. On Windows that command fail",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2132",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "labeled issue: docs: correct the stale organisation and good-first-issue counts in README",
+      "description": "Two numbers in `README.md` disagree with the data the app actually ships.\n\n**Organisation count.** The README says 184 in five places (lines 9, 38, 48",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2131",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "labeled issue: docs: correct the stale organisation and good-first-issue counts in README",
+      "description": "Two numbers in `README.md` disagree with the data the app actually ships.\n\n**Organisation count.** The README says 184 in five places (lines 9, 38, 48",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2131",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "labeled issue: fix(sw): fail CI when CRITICAL_ASSETS changes without a CACHE_NAME bump",
+      "description": "`sw.js` line 1 hardcodes the cache version:\n\n```js\nconst CACHE_NAME = 'gsoc-finder-20261122180000';\n```\n\nThe activate handler deletes every cache whos",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2129",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "labeled issue: fix(sw): fail CI when CRITICAL_ASSETS changes without a CACHE_NAME bump",
+      "description": "`sw.js` line 1 hardcodes the cache version:\n\n```js\nconst CACHE_NAME = 'gsoc-finder-20261122180000';\n```\n\nThe activate handler deletes every cache whos",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2129",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "labeled issue: docs: correct the stale organisation and good-first-issue counts in README",
+      "description": "Two numbers in `README.md` disagree with the data the app actually ships.\n\n**Organisation count.** The README says 184 in five places (lines 9, 38, 48",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2131",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "labeled issue: fix(sw): fail CI when CRITICAL_ASSETS changes without a CACHE_NAME bump",
+      "description": "`sw.js` line 1 hardcodes the cache version:\n\n```js\nconst CACHE_NAME = 'gsoc-finder-20261122180000';\n```\n\nThe activate handler deletes every cache whos",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2129",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "labeled issue: docs: correct the stale organisation and good-first-issue counts in README",
+      "description": "Two numbers in `README.md` disagree with the data the app actually ships.\n\n**Organisation count.** The README says 184 in five places (lines 9, 38, 48",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2131",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "opened issue: fix(sw): fail CI when CRITICAL_ASSETS changes without a CACHE_NAME bump",
+      "description": "`sw.js` line 1 hardcodes the cache version:\n\n```js\nconst CACHE_NAME = 'gsoc-finder-20261122180000';\n```\n\nThe activate handler deletes every cache whos",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2129",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "opened issue: docs: correct the stale organisation and good-first-issue counts in README",
+      "description": "Two numbers in `README.md` disagree with the data the app actually ships.\n\n**Organisation count.** The README says 184 in five places (lines 9, 38, 48",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2131",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "labeled issue: fix(data): data/org-stats.json ships as an empty object with no schema",
+      "description": "`data/org-stats.json` is three bytes: `{}`. Its validator branch in `scripts/validate-generated-data.js` admits as much:\n\n```js\n// Current generated d",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2130",
+      "type": "issue"
     },
     {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-03",
-      "type": "review"
+      "title": "labeled issue: fix(data): data/org-stats.json ships as an empty object with no schema",
+      "description": "`data/org-stats.json` is three bytes: `{}`. Its validator branch in `scripts/validate-generated-data.js` admits as much:\n\n```js\n// Current generated d",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2130",
+      "type": "issue"
     }
   ],
-  "lastUpdated": "2026-12-04T12:02:45.044Z"
+  "lastUpdated": "2026-12-05T05:12:35.251Z"
 }

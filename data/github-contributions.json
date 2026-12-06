@@ -2,10 +2,23 @@
   "stats": {
     "commits": 0,
     "pullRequests": 0,
-    "issues": 74,
-    "reviews": 0
+    "issues": 73,
+    "reviews": 1
   },
   "contributions": [
+    {
+      "title": "Pushed commits to S3DFX-CYBER/FindMyGSoC",
+      "description": "Code changes",
+      "date": "2026-12-05",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC",
+      "type": "commit"
+    },
+    {
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2026-12-05",
+      "type": "review"
+    },
     {
       "title": "labeled issue: chore(ci): flag drift between the inline script in index.html and src/js/app.js",
       "description": "`docs/TECHNICAL.md`, under \"The two copies of the app script\", describes the arrangement honestly: `index.html` carries a large inline `<script>` that",
@@ -131,21 +144,7 @@
       "date": "2026-12-05",
       "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2131",
       "type": "issue"
-    },
-    {
-      "title": "labeled issue: fix(data): data/org-stats.json ships as an empty object with no schema",
-      "description": "`data/org-stats.json` is three bytes: `{}`. Its validator branch in `scripts/validate-generated-data.js` admits as much:\n\n```js\n// Current generated d",
-      "date": "2026-12-05",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2130",
-      "type": "issue"
-    },
-    {
-      "title": "labeled issue: fix(data): data/org-stats.json ships as an empty object with no schema",
-      "description": "`data/org-stats.json` is three bytes: `{}`. Its validator branch in `scripts/validate-generated-data.js` admits as much:\n\n```js\n// Current generated d",
-      "date": "2026-12-05",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2130",
-      "type": "issue"
     }
   ],
-  "lastUpdated": "2026-12-05T05:12:35.251Z"
+  "lastUpdated": "2026-12-06T04:51:25.023Z"
 }

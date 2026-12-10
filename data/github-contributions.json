@@ -1,11 +1,78 @@
 {
   "stats": {
     "commits": 0,
-    "pullRequests": 6,
-    "issues": 60,
-    "reviews": 4
+    "pullRequests": 7,
+    "issues": 55,
+    "reviews": 6
   },
   "contributions": [
+    {
+      "title": "opened PR: undefined",
+      "description": "Pull request",
+      "date": "2026-12-10",
+      "type": "pull_request"
+    },
+    {
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2026-12-10",
+      "type": "review"
+    },
+    {
+      "title": "labeled issue: feat: show the 2027 cycle, now that Google has published the dates",
+      "description": "Google announced GSoC 2027 on 9 December 2026. The app still shows the 2026 schedule and a 'selection complete' countdown.\n\n**Published dates**\n- Ment",
+      "date": "2026-12-10",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2142",
+      "type": "issue"
+    },
+    {
+      "title": "opened issue: feat: show the 2027 cycle, now that Google has published the dates",
+      "description": "Google announced GSoC 2027 on 9 December 2026. The app still shows the 2026 schedule and a 'selection complete' countdown.\n\n**Published dates**\n- Ment",
+      "date": "2026-12-10",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2142",
+      "type": "issue"
+    },
+    {
+      "title": "assigned issue: docs: correct the stale organisation and good-first-issue counts in README",
+      "description": "Two numbers in `README.md` disagree with the data the app actually ships.\n\n**Organisation count.** The README says 184 in five places (lines 9, 38, 48",
+      "date": "2026-12-10",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2131",
+      "type": "issue"
+    },
+    {
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2026-12-09",
+      "type": "review"
+    },
+    {
+      "title": "Pushed commits to TENET-DEV-AI/TENET-AI",
+      "description": "Code changes",
+      "date": "2026-12-08",
+      "url": "https://github.com/TENET-DEV-AI/TENET-AI",
+      "type": "commit"
+    },
+    {
+      "title": "Pushed commits to S3DFX-CYBER/FindMyGSoC",
+      "description": "Code changes",
+      "date": "2026-12-08",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC",
+      "type": "commit"
+    },
+    {
+      "title": "Pushed commits to S3DFX-CYBER/Robotics-Security-Testing-Guide",
+      "description": "Code changes",
+      "date": "2026-12-08",
+      "url": "https://github.com/S3DFX-CYBER/Robotics-Security-Testing-Guide",
+      "type": "commit"
+    },
+    {
+      "title": "Pushed commits to S3DFX-CYBER/Robotics-Security-Testing-Guide",
+      "description": "Code changes",
+      "date": "2026-12-08",
+      "url": "https://github.com/S3DFX-CYBER/Robotics-Security-Testing-Guide",
+      "type": "commit"
+    },
     {
       "title": "Reviewed PR: undefined",
       "description": "Pull request review",
@@ -70,72 +137,7 @@
       "date": "2026-12-06",
       "url": "https://github.com/S3DFX-CYBER/Robotics-Security-Testing-Guide",
       "type": "commit"
-    },
-    {
-      "title": "Pushed commits to S3DFX-CYBER/FindMyGSoC",
-      "description": "Code changes",
-      "date": "2026-12-06",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC",
-      "type": "commit"
-    },
-    {
-      "title": "Pushed commits to S3DFX-CYBER/Robotics-Security-Testing-Guide",
-      "description": "Code changes",
-      "date": "2026-12-06",
-      "url": "https://github.com/S3DFX-CYBER/Robotics-Security-Testing-Guide",
-      "type": "commit"
-    },
-    {
-      "title": "merged PR: undefined",
-      "description": "Pull request",
-      "date": "2026-12-06",
-      "type": "pull_request"
-    },
-    {
-      "title": "opened PR: undefined",
-      "description": "Pull request",
-      "date": "2026-12-06",
-      "type": "pull_request"
-    },
-    {
-      "title": "closed PR: undefined",
-      "description": "Pull request",
-      "date": "2026-12-06",
-      "type": "pull_request"
-    },
-    {
-      "title": "opened PR: undefined",
-      "description": "Pull request",
-      "date": "2026-12-06",
-      "type": "pull_request"
-    },
-    {
-      "title": "Pushed commits to chanchall26/TENET-AI",
-      "description": "Code changes",
-      "date": "2026-12-05",
-      "url": "https://github.com/chanchall26/TENET-AI",
-      "type": "commit"
-    },
-    {
-      "title": "Pushed commits to S3DFX-CYBER/FindMyGSoC",
-      "description": "Code changes",
-      "date": "2026-12-05",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC",
-      "type": "commit"
-    },
-    {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-05",
-      "type": "review"
-    },
-    {
-      "title": "labeled issue: chore(ci): flag drift between the inline script in index.html and src/js/app.js",
-      "description": "`docs/TECHNICAL.md`, under \"The two copies of the app script\", describes the arrangement honestly: `index.html` carries a large inline `<script>` that",
-      "date": "2026-12-05",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2133",
-      "type": "issue"
     }
   ],
-  "lastUpdated": "2026-12-09T08:34:24.039Z"
+  "lastUpdated": "2026-12-10T12:01:52.699Z"
 }

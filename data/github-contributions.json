@@ -1,11 +1,57 @@
 {
   "stats": {
     "commits": 0,
-    "pullRequests": 7,
-    "issues": 55,
-    "reviews": 6
+    "pullRequests": 8,
+    "issues": 53,
+    "reviews": 8
   },
   "contributions": [
+    {
+      "title": "closed issue: docs: correct the stale organisation and good-first-issue counts in README",
+      "description": "Two numbers in `README.md` disagree with the data the app actually ships.\n\n**Organisation count.** The README says 184 in five places (lines 9, 38, 48",
+      "date": "2026-12-11",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2131",
+      "type": "issue"
+    },
+    {
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2026-12-11",
+      "type": "review"
+    },
+    {
+      "title": "Pushed commits to S3DFX-CYBER/FindMyGSoC",
+      "description": "Code changes",
+      "date": "2026-12-10",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC",
+      "type": "commit"
+    },
+    {
+      "title": "Pushed commits to S3DFX-CYBER/FindMyGSoC",
+      "description": "Code changes",
+      "date": "2026-12-10",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC",
+      "type": "commit"
+    },
+    {
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2026-12-10",
+      "type": "review"
+    },
+    {
+      "title": "closed issue: feat: show the 2027 cycle, now that Google has published the dates",
+      "description": "Google announced GSoC 2027 on 9 December 2026. The app still shows the 2026 schedule and a 'selection complete' countdown.\n\n**Published dates**\n- Ment",
+      "date": "2026-12-10",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2142",
+      "type": "issue"
+    },
+    {
+      "title": "merged PR: undefined",
+      "description": "Pull request",
+      "date": "2026-12-10",
+      "type": "pull_request"
+    },
     {
       "title": "opened PR: undefined",
       "description": "Pull request",
@@ -90,54 +136,7 @@
       "description": "Pull request",
       "date": "2026-12-08",
       "type": "pull_request"
-    },
-    {
-      "title": "Pushed commits to S3DFX-CYBER/FindMyGSoC",
-      "description": "Code changes",
-      "date": "2026-12-07",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC",
-      "type": "commit"
-    },
-    {
-      "title": "assigned issue: test: add unit tests for src/js/footer.js and src/js/landing.js",
-      "description": "Two shipped modules have no tests.\n\n`src/js/footer.js` fetches `src/components/footer.html` at runtime and injects it. What happens when that fetch fa",
-      "date": "2026-12-07",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2126",
-      "type": "issue"
-    },
-    {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-07",
-      "type": "review"
-    },
-    {
-      "title": "Reviewed PR: undefined",
-      "description": "Pull request review",
-      "date": "2026-12-07",
-      "type": "review"
-    },
-    {
-      "title": "Pushed commits to S3DFX-CYBER/Robotics-Security-Testing-Guide",
-      "description": "Code changes",
-      "date": "2026-12-06",
-      "url": "https://github.com/S3DFX-CYBER/Robotics-Security-Testing-Guide",
-      "type": "commit"
-    },
-    {
-      "title": "Pushed commits to S3DFX-CYBER/Robotics-Security-Testing-Guide",
-      "description": "Code changes",
-      "date": "2026-12-06",
-      "url": "https://github.com/S3DFX-CYBER/Robotics-Security-Testing-Guide",
-      "type": "commit"
-    },
-    {
-      "title": "Pushed commits to S3DFX-CYBER/Robotics-Security-Testing-Guide",
-      "description": "Code changes",
-      "date": "2026-12-06",
-      "url": "https://github.com/S3DFX-CYBER/Robotics-Security-Testing-Guide",
-      "type": "commit"
     }
   ],
-  "lastUpdated": "2026-12-10T12:01:52.699Z"
+  "lastUpdated": "2026-12-11T12:48:50.844Z"
 }

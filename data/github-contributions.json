@@ -1,151 +1,147 @@
 {
   "stats": {
     "commits": 0,
-    "pullRequests": 0,
-    "issues": 93,
-    "reviews": 0
+    "pullRequests": 7,
+    "issues": 69,
+    "reviews": 4
   },
   "contributions": [
     {
-      "title": "assigned issue: docs: remove emoji from docs/gamification.md",
-      "description": "`AGENTS.md` says: \"No emoji in UI copy or documentation\". `docs/gamification.md` still uses emoji in the badge table and the analytics note (lines 11,",
-      "date": "2026-12-31",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2173",
-      "type": "issue"
-    },
-    {
-      "title": "assigned issue: chore(ci): flag drift between the inline script in index.html and src/js/app.js",
-      "description": "`docs/TECHNICAL.md`, under \"The two copies of the app script\", describes the arrangement honestly: `index.html` carries a large inline `<script>` that",
-      "date": "2026-12-31",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2133",
-      "type": "issue"
-    },
-    {
-      "title": "assigned issue: fix: footer links point at the old repository name",
-      "description": "`src/components/footer.html` still links to the repository's previous name, `GSoC-Org-Finder-`:\n\n- line 33: the Resources link\n- line 37: the Contribu",
-      "date": "2026-12-31",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2169",
-      "type": "issue"
-    },
-    {
-      "title": "assigned issue: fix: landing.html images have no loading=\"lazy\"",
+      "title": "closed issue: fix: landing.html images have no loading=\"lazy\"",
       "description": "`landing.html` loads eight images and none has a `loading` attribute. Most are below the fold (e.g. `what.webp` at line 295, `suite.webp` at line 362,",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2181",
       "type": "issue"
     },
     {
-      "title": "assigned issue: fix: index.html #top section is not focusable for the skip link",
-      "description": "`landing.html:152` makes its skip-link target focusable:\n\n```html\n<section class=\"hero\" id=\"top\" tabindex=\"-1\">\n```\n\n`index.html:2539` has `id=\"top\"` ",
-      "date": "2026-12-31",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2183",
+      "title": "labeled PR: undefined",
+      "description": "Pull request",
+      "date": "2027-01-01",
+      "type": "pull_request"
+    },
+    {
+      "title": "labeled PR: undefined",
+      "description": "Pull request",
+      "date": "2027-01-01",
+      "type": "pull_request"
+    },
+    {
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2027-01-01",
+      "type": "review"
+    },
+    {
+      "title": "Reviewed PR: undefined",
+      "description": "Pull request review",
+      "date": "2027-01-01",
+      "type": "review"
+    },
+    {
+      "title": "assigned issue: test: add unit tests for src/js/recommendation-ui.js",
+      "description": "The recommendation cards are assembled by string interpolation into `innerHTML`. The only thing standing between an organisation name supplied by the ",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2125",
       "type": "issue"
     },
     {
-      "title": "assigned issue: chore: sw.js precache omits privacy.html",
-      "description": "The service worker precaches `index.html` and `landing.html` (`sw.js` lines 2-19) but not `privacy.html`, which is linked from the footer. Offline, th",
-      "date": "2026-12-31",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2187",
+      "title": "labeled issue: test: add unit tests for src/js/recommendation-ui.js",
+      "description": "The recommendation cards are assembled by string interpolation into `innerHTML`. The only thing standing between an organisation name supplied by the ",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2125",
       "type": "issue"
     },
     {
-      "title": "assigned issue: feat: validate that data/ org keys exist in the organisation dataset",
-      "description": "`scripts/validate-generated-data.js` checks the shape of `data/project-facts.json` and `data/projects-2026.json` but never checks that the organisatio",
-      "date": "2026-12-31",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2203",
+      "title": "labeled issue: test: add unit tests for src/js/recommendation-ui.js",
+      "description": "The recommendation cards are assembled by string interpolation into `innerHTML`. The only thing standing between an organisation name supplied by the ",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2125",
       "type": "issue"
     },
     {
-      "title": "assigned issue: refactor: share the service-worker test harness between cache.test.js and sw.test.js",
-      "description": "`tests/cache.test.js` and `tests/sw.test.js` each build almost the same service-worker mock (`globalThis.self`, `caches`, `fetch`, `URL`). The two cop",
-      "date": "2026-12-31",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2204",
+      "title": "unlabeled issue: test: add unit tests for src/js/recommendation-ui.js",
+      "description": "The recommendation cards are assembled by string interpolation into `innerHTML`. The only thing standing between an organisation name supplied by the ",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2125",
       "type": "issue"
     },
     {
-      "title": "assigned issue: test: add an integration test for api/github.js modes with a mocked fetch",
-      "description": "`api/github.js` has four response shapes (`repo`, `repo&gfi=1`, `repo&issues=1&gfi=1`, `user`) and caching per shape. Only the 400 paths are easy to t",
-      "date": "2026-12-31",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2205",
+      "title": "assigned issue: fix: landing.html has a duplicate twitter:card meta tag",
+      "description": "`landing.html` declares the same meta tag twice, on consecutive lines:\n\n- line 24: `<meta name=\"twitter:card\" content=\"summary_large_image\" />`\n- line",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2172",
       "type": "issue"
     },
     {
-      "title": "Pushed commits to S3DFX-CYBER/FindMyGSoC",
-      "description": "Code changes",
-      "date": "2026-12-30",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC",
-      "type": "commit"
-    },
-    {
-      "title": "assigned issue: fix: api/github.js repo and commit fetches have no timeout",
-      "description": "The user-profile branch passes `signal: AbortSignal.timeout(5000)` to its fetch (line 88). The other three fetch paths — `?gfi=1&issues=1` (line 160),",
-      "date": "2026-12-30",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2200",
+      "title": "assigned issue: docs: .env.example calls GITHUB_TOKEN required, but the README says it is optional",
+      "description": "`.env.example:2` says \"GitHub API token for live stats and Good First Issues (required)\". `README.md:89` says the opposite:\n\n> Without a `GITHUB_TOKEN",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2178",
       "type": "issue"
     },
     {
-      "title": "unlabeled issue: fix: api/github.js repo and commit fetches have no timeout",
-      "description": "The user-profile branch passes `signal: AbortSignal.timeout(5000)` to its fetch (line 88). The other three fetch paths — `?gfi=1&issues=1` (line 160),",
-      "date": "2026-12-30",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2200",
+      "title": "assigned issue: chore: package.json has no engines field for the Node version",
+      "description": "`CONTRIBUTING.md` says \"Requirements: Node 20 or newer.\" and `README.md` repeats the tooling needs, but `package.json` has no `engines` field, so noth",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2180",
       "type": "issue"
     },
     {
-      "title": "opened issue: test: add an integration test for api/github.js modes with a mocked fetch",
-      "description": "`api/github.js` has four response shapes (`repo`, `repo&gfi=1`, `repo&issues=1&gfi=1`, `user`) and caching per shape. Only the 400 paths are easy to t",
-      "date": "2026-12-30",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2205",
+      "title": "assigned issue: fix: org card bookmark button has a title but no aria-label",
+      "description": "`docs/TECHNICAL.md` (Accessibility contract) says: \"Every icon-only control has an aria-label.\" The bookmark button in the org card template (`index.h",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2184",
       "type": "issue"
     },
     {
-      "title": "labeled issue: test: add an integration test for api/github.js modes with a mocked fetch",
-      "description": "`api/github.js` has four response shapes (`repo`, `repo&gfi=1`, `repo&issues=1&gfi=1`, `user`) and caching per shape. Only the 400 paths are easy to t",
-      "date": "2026-12-30",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2205",
+      "title": "assigned issue: chore: .github/scripts comments still name the old repository",
+      "description": "Two label scripts still use the old repository name in their usage comments:\n\n- `.github/scripts/create-gssoc-labels.sh:13`\n- `.github/scripts/create-",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2186",
       "type": "issue"
     },
     {
-      "title": "labeled issue: test: add an integration test for api/github.js modes with a mocked fetch",
-      "description": "`api/github.js` has four response shapes (`repo`, `repo&gfi=1`, `repo&issues=1&gfi=1`, `user`) and caching per shape. Only the 400 paths are easy to t",
-      "date": "2026-12-30",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2205",
+      "title": "assigned issue: test: add unit tests for scripts/generate-ui-cache.js",
+      "description": "`scripts/generate-ui-cache.js` (38 lines) builds `data/ui-summary.json` from `data/issues.json`, and nothing tests it. `validate-generated-data.js` ch",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2193",
       "type": "issue"
     },
     {
-      "title": "labeled issue: test: add an integration test for api/github.js modes with a mocked fetch",
-      "description": "`api/github.js` has four response shapes (`repo`, `repo&gfi=1`, `repo&issues=1&gfi=1`, `user`) and caching per shape. Only the 400 paths are easy to t",
-      "date": "2026-12-30",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2205",
+      "title": "assigned issue: test: add unit tests for scripts/extract-mentors.js",
+      "description": "`scripts/extract-mentors.js` (553 lines) is the largest untested script. It parses mentor contacts out of fetched pages.\n\n**What to do**\n\nAdd `tests/e",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2194",
       "type": "issue"
     },
     {
-      "title": "labeled issue: refactor: share the service-worker test harness between cache.test.js and sw.test.js",
-      "description": "`tests/cache.test.js` and `tests/sw.test.js` each build almost the same service-worker mock (`globalThis.self`, `caches`, `fetch`, `URL`). The two cop",
-      "date": "2026-12-30",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2204",
+      "title": "assigned issue: test: add input-validation tests for api/github.js",
+      "description": "`api/github.js` returns 400 for a missing parameter, a malformed `repo` (line 37) and a malformed `user` (line 41), and 204 for `OPTIONS`. None of tha",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2196",
       "type": "issue"
     },
     {
-      "title": "opened issue: refactor: share the service-worker test harness between cache.test.js and sw.test.js",
-      "description": "`tests/cache.test.js` and `tests/sw.test.js` each build almost the same service-worker mock (`globalThis.self`, `caches`, `fetch`, `URL`). The two cop",
-      "date": "2026-12-30",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2204",
+      "title": "assigned issue: test: assert src/js/org.js and scripts/orgs.js stay identical",
+      "description": "The organisation dataset is kept in two copies — `src/js/org.js` (the browser) and `scripts/orgs.js` (the scripts) — and today they are byte-identical",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2197",
       "type": "issue"
     },
     {
-      "title": "labeled issue: refactor: share the service-worker test harness between cache.test.js and sw.test.js",
-      "description": "`tests/cache.test.js` and `tests/sw.test.js` each build almost the same service-worker mock (`globalThis.self`, `caches`, `fetch`, `URL`). The two cop",
-      "date": "2026-12-30",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2204",
+      "title": "assigned issue: test: assert sw.js CRITICAL_ASSETS covers every script index.html loads",
+      "description": "`sw.js`'s `CRITICAL_ASSETS` list is hand-maintained, and it has already drifted: `index.html:7407` loads `src/js/badges-mvp.js`, which is not precache",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2198",
       "type": "issue"
     },
     {
-      "title": "labeled issue: refactor: share the service-worker test harness between cache.test.js and sw.test.js",
-      "description": "`tests/cache.test.js` and `tests/sw.test.js` each build almost the same service-worker mock (`globalThis.self`, `caches`, `fetch`, `URL`). The two cop",
-      "date": "2026-12-30",
-      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2204",
+      "title": "assigned issue: chore: src/js/tailwind-config.js has drifted from the inline config in index.html",
+      "description": "`src/js/tailwind-config.js` (60 lines) is linted (`package.json` line 7) but no page loads it — `index.html` sets `tailwind.config` inline at line 93.",
+      "date": "2027-01-01",
+      "url": "https://github.com/S3DFX-CYBER/FindMyGSoC/issues/2201",
       "type": "issue"
     }
   ],
-  "lastUpdated": "2027-01-01T04:38:57.927Z"
+  "lastUpdated": "2027-01-02T04:02:42.705Z"
 }
